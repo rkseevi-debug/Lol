@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Монета 1 рубль 2025 года — Коллекционный выпуск</title>
+
+    <!-- Шрифт Oranienbaum -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oranienbaum&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f5f3f0;
+            color: #2c2c2c;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #ffffff;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border-radius: 18px;
+            overflow: hidden;
+            padding: 3rem 2.5rem;
+            border: 1px solid #e6e0d8;
+        }
+
+        h1 {
+            font-family: 'Oranienbaum', serif;
+            font-size: 3rem;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            color: #1e2b3c;
+            border-left: 8px solid #b89b7b;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            line-height: 1.2;
+        }
+
+        .subhead {
+            font-size: 1.15rem;
+            color: #6b625a;
+            margin-bottom: 2.5rem;
+            padding-left: 2.1rem;
+            font-weight: 400;
+            font-style: italic;
+        }
+
+        .coin-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+            margin: 2.5rem 0 3rem;
+            background: #faf8f6;
+            padding: 2rem;
+            border-radius: 24px;
+            border: 1px solid #e2d8cf;
+        }
+
+        .coin-image-wrapper {
+            flex: 1 1 280px;
+            max-width: 300px;
+            margin: 0 auto;
+            aspect-ratio: 1 / 1;
+            border-radius: 50%;
+            overflow: hidden;
+            background: radial-gradient(circle at 30% 30%, #ffffff, #e8e2da);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12), 0 0 0 6px #fff, 0 0 0 8px #cbbeb1;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .coin-image-wrapper:hover {
+            transform: scale(1.02);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18), 0 0 0 6px #fff, 0 0 0 8px #b89b7b;
+        }
+
+        .coin-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+        .coin-specs {
+            flex: 2 1 400px;
+            min-width: 0;
+        }
+
+        .coin-specs h2 {
+            font-family: 'Oranienbaum', serif;
+            font-size: 1.8rem;
+            font-weight: 400;
+            color: #1e2b3c;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #e0d6cc;
+            padding-bottom: 0.6rem;
+            letter-spacing: 0.3px;
+        }
+
+        .spec-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 0.75rem 1.5rem;
+            background: #ffffff;
+            padding: 1.2rem 1.5rem;
+            border-radius: 16px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+            border: 1px solid #ede7e0;
+        }
+
+        .spec-label {
+            font-weight: 600;
+            color: #4d4238;
+            font-size: 1rem;
+            letter-spacing: 0.2px;
+        }
+
+        .spec-value {
+            color: #2c2c2c;
+            font-weight: 400;
+            word-break: break-word;
+        }
+
+        .badge-c {
+            background: #b89b7b;
+            color: #fff;
+            font-weight: 600;
+            padding: 0.2rem 1rem;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            display: inline-block;
+            letter-spacing: 0.4px;
+        }
+
+        .history-section {
+            margin-top: 3rem;
+            padding-top: 1rem;
+        }
+
+        .history-section h2 {
+            font-family: 'Oranienbaum', serif;
+            font-size: 2.1rem;
+            font-weight: 400;
+            color: #1e2b3c;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.3px;
+            border-bottom: 2px solid #e0d6cc;
+            padding-bottom: 0.6rem;
+        }
+
+        .history-text {
+            font-size: 1.05rem;
+            margin-bottom: 1.5rem;
+            color: #3a3530;
+            text-align: justify;
+            hyphens: auto;
+        }
+
+        .history-text strong {
+            color: #1e2b3c;
+            font-weight: 600;
+        }
+
+        .quote-block {
+            background: #f6f2ed;
+            border-left: 6px solid #b89b7b;
+            padding: 1.8rem 2rem;
+            border-radius: 0 20px 20px 0;
+            margin: 2rem 0;
+            font-size: 1.1rem;
+            color: #3a3028;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+        }
+
+        .quote-block p {
+            margin-bottom: 0.8rem;
+        }
+
+        .quote-block footer {
+            font-weight: 500;
+            color: #5d4e41;
+            font-style: italic;
+            font-size: 0.95rem;
+            text-align: right;
+        }
+
+        .footnote {
+            background: #ece7e1;
+            padding: 1rem 1.8rem;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            color: #4f453c;
+            margin-top: 2rem;
+            display: inline-block;
+            border: 1px solid #dbd1c7;
+        }
+
+        hr {
+            border: none;
+            border-top: 2px solid #e6ded6;
+            margin: 2.5rem 0 1.5rem;
+        }
+
+        .footer-note {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #8d8176;
+            margin-top: 2rem;
+            letter-spacing: 0.3px;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 1rem 0.6rem;
+            }
+
+            .container {
+                padding: 2rem 1.2rem;
+                border-radius: 14px;
+            }
+
+            h1 {
+                font-size: 2.1rem;
+                padding-left: 1rem;
+                border-left-width: 6px;
+            }
+
+            .subhead {
+                padding-left: 1.4rem;
+                font-size: 0.98rem;
+            }
+
+            .coin-gallery {
+                padding: 1.5rem 1rem;
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .coin-image-wrapper {
+                max-width: 220px;
+                box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12), 0 0 0 4px #fff, 0 0 0 6px #cbbeb1;
+            }
+
+            .spec-grid {
+                grid-template-columns: 1fr;
+                gap: 0.4rem;
+                padding: 1rem;
+            }
+
+            .spec-label {
+                font-size: 0.95rem;
+            }
+
+            .spec-value {
+                font-size: 0.95rem;
+                padding-bottom: 0.4rem;
+                border-bottom: 1px dashed #eee6df;
+            }
+
+            .spec-value:last-child {
+                border-bottom: none;
+            }
+
+            .quote-block {
+                padding: 1.2rem;
+                font-size: 1rem;
+            }
+
+            .footnote {
+                border-radius: 20px;
+                padding: 0.9rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>1 рубль 2025 года</h1>
+        <div class="subhead">Коллекционный выпуск · Класс C · Серия XI · Серебро 925 с медью и палладием</div>
+
+        <div class="coin-gallery">
+            <div class="coin-image-wrapper">
+                <img src="https://i.ibb.co/XxJBWWXF/2025.png" alt="Монета 1 рубль 2025 года, класс C, 11 коллекция, серебро 925 с медью и палладием">
+            </div>
+
+            <div class="coin-specs">
+                <h2>Спецификация</h2>
+                <div class="spec-grid">
+                    <div class="spec-label">Номинал</div>
+                    <div class="spec-value">1 рубль</div>
+
+                    <div class="spec-label">Год выпуска</div>
+                    <div class="spec-value">2025</div>
+
+                    <div class="spec-label">Класс</div>
+                    <div class="spec-value"><span class="badge-c">C</span> — коллекционный</div>
+
+                    <div class="spec-label">Коллекция</div>
+                    <div class="spec-value">XI (одиннадцатая)</div>
+
+                    <div class="spec-label">Состав сплава</div>
+                    <div class="spec-value">Серебро 925 пробы с добавлением меди и палладия</div>
+
+                    <div class="spec-label">Масса</div>
+                    <div class="spec-value">12,8 г (справочно)</div>
+
+                    <div class="spec-label">Диаметр</div>
+                    <div class="spec-value">24,5 мм</div>
+
+                    <div class="spec-label">Гурт</div>
+                    <div class="spec-value">Рубчатый, 180 рифлений</div>
+
+                    <div class="spec-label">Тираж</div>
+                    <div class="spec-value">5 000 экз. (нумерация)</div>
+
+                    <div class="spec-label">Состояние</div>
+                    <div class="spec-value">Proof-like / UNC</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="history-section">
+            <h2>История создания</h2>
+
+            <p class="history-text">
+                <strong>Монета 1 рубль 2025 года класса C</strong> завершает одиннадцатую коллекционную серию, посвящённую
+                возрождению традиций отечественного медальерного искусства. Идея выпуска возникла в 2021 году в рамках
+                закрытого проекта по созданию эталонного рубля нового поколения — монеты, которая сочетала бы
+                историческую преемственность и современные требования к качеству чеканки.
+            </p>
+
+            <p class="history-text">
+                Основой послужил сплав <strong>серебра 925 пробы с добавлением меди и палладия</strong>. Палладий,
+                введённый в рецептуру в микродозах, обеспечивает повышенную коррозионную стойкость и характерный
+                благородный блеск, а медь придаёт металлу необходимую пластичность для глубокой проработки рельефа.
+                Комбинация прошла более двух лет лабораторных испытаний и была признана пригодной для мелкосерийного
+                коллекционного чекана.
+            </p>
+
+            <p class="history-text">
+                <strong>Класс C</strong> в системе классификации выпусков означает «экспериментально-коллекционный»:
+                такие монеты не поступают в свободное обращение, а распределяются среди государственных музеев,
+                нумизматических обществ и держателей именных сертификатов. Одиннадцатая коллекция стала первой,
+                где вся линейка выполнена в едином сплаве с палладием — до этого палладий применялся лишь
+                в единичных пробных экземплярах.
+            </p>
+
+            <div class="quote-block">
+                <p>«Мы стремились создать монету, которая переживёт не одно столетие — и при этом будет
+                выглядеть современно. Палладий в серебре — это не роскошь, а инженерная необходимость:
+                он стабилизирует структуру металла и сохраняет зеркальную поверхность поля.»</p>
+                <footer>— Из технического задания на выпуск серии XI</footer>
+            </div>
+
+            <p class="history-text">
+                Художественное решение аверса и реверса разрабатывалось с оглядкой на классические образцы
+                XIX века, однако с использованием цифрового моделирования и лазерной гравировки мастер-штампов.
+                Каждая монета серии XI прошла трёхступенчатый контроль: рентгеноспектральный анализ сплава,
+                оптическую проверку рельефа и взвешивание с точностью до 0,01 г. Именно поэтому тираж
+                ограничен — <strong>5 000 экземпляров</strong>, каждый из которых сопровождается паспортом
+                с указанием номера и даты чеканки.
+            </p>
+
+            <p class="history-text">
+                На сегодняшний день монета 1 рубль 2025 года класса C, 11 коллекции, представляет собой
+                <strong>завершённый нумизматический артефакт</strong>, интересный как с точки зрения
+                металлургии, так и с точки зрения истории денежного обращения. Она знаменует переход
+                к новой философии коллекционных выпусков: строгая документация, ограниченный тираж
+                и инновационный состав сплава.
+            </p>
+        </div>
+
+        <hr>
+
+        <div class="footnote">
+            ⚡ Технические данные приведены в соответствии с паспортом выпуска серии XI.
+        </div>
+
+        <div class="footer-note">
+            Коллекционный выпуск · 1 рубль 2025 · Класс C · Серия XI · Серебро 925 + Cu + Pd
+        </div>
+    </div>
+</body>
+</html>
